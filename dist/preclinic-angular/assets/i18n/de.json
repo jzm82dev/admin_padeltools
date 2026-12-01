@@ -517,6 +517,8 @@
             "set_2": "Satz 2",
             "set_3": "Satz 3",
             "match": "Spiel",
+            "match_finished": "Beendet",
+            "no_result": "Noch kein Ergebnis",
             "not_match_played": "Du hast noch kein Spiel gespielt",
             "league_matches": "Ligaspiele",
             "tournament_matches": "Turnierspiele",
