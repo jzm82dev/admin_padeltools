@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Portada y portada de jugadores: una dirección por idioma, enlazadas entre sí (hreflang). -->
+  <url>
+    <loc>https://weloveracket.com/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/fr</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/de</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/players</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/players"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/players"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/players"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/players"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/players"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/en/players</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/players"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/players"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/players"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/players"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/players"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/fr/players</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/players"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/players"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/players"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/players"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/players"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/de/players</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/players"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/players"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/players"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/players"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/players"/>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Resto de páginas públicas (sin versión por idioma). -->
+  <url>
+    <loc>https://weloveracket.com/view-clubs</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/view-tournaments</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/view-leagues</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/login</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/register-club</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/register-player</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/terms-and-conditions</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.1</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cookie-policy</loc>
+    <lastmod>2026-02-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.1</priority>
+  </url>
+</urlset>
