@@ -89,39 +89,267 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <!-- Páginas de contenido (solo en español por ahora). -->
+  <!-- Páginas de contenido, en los 4 idiomas y enlazadas entre sí (hreflang). -->
   <url>
     <loc>https://weloveracket.com/software-gestion-club-padel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/software-gestion-club-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/padel-club-management-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-gestion-club-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-club-verwaltungssoftware"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/software-gestion-club-padel"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://weloveracket.com/crear-torneo-padel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-torneo-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-padel-tournament"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-tournoi-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-turnier-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-torneo-padel"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://weloveracket.com/crear-liga-padel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-liga-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-padel-league"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-championnat-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-liga-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-liga-padel"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://weloveracket.com/reservas-pistas-padel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/reservas-pistas-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/padel-court-booking-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-reservation-terrains-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-platzbuchung-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/reservas-pistas-padel"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://weloveracket.com/software-gestion-club-pickleball</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/software-gestion-club-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/pickleball-club-management-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-gestion-club-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/pickleball-club-verwaltungssoftware"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/software-gestion-club-pickleball"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://weloveracket.com/crear-torneo-pickleball</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-torneo-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-pickleball-tournament"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-tournoi-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/pickleball-turnier-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-torneo-pickleball"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/en/padel-club-management-software</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/software-gestion-club-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/padel-club-management-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-gestion-club-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-club-verwaltungssoftware"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/software-gestion-club-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/en/create-padel-tournament</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-torneo-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-padel-tournament"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-tournoi-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-turnier-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-torneo-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/en/create-padel-league</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-liga-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-padel-league"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-championnat-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-liga-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-liga-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/en/padel-court-booking-software</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/reservas-pistas-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/padel-court-booking-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-reservation-terrains-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-platzbuchung-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/reservas-pistas-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/en/pickleball-club-management-software</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/software-gestion-club-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/pickleball-club-management-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-gestion-club-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/pickleball-club-verwaltungssoftware"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/software-gestion-club-pickleball"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/en/create-pickleball-tournament</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-torneo-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-pickleball-tournament"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-tournoi-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/pickleball-turnier-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-torneo-pickleball"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/fr/logiciel-gestion-club-padel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/software-gestion-club-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/padel-club-management-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-gestion-club-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-club-verwaltungssoftware"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/software-gestion-club-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/fr/creer-tournoi-padel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-torneo-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-padel-tournament"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-tournoi-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-turnier-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-torneo-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/fr/creer-championnat-padel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-liga-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-padel-league"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-championnat-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-liga-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-liga-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/fr/logiciel-reservation-terrains-padel</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/reservas-pistas-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/padel-court-booking-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-reservation-terrains-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-platzbuchung-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/reservas-pistas-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/fr/logiciel-gestion-club-pickleball</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/software-gestion-club-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/pickleball-club-management-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-gestion-club-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/pickleball-club-verwaltungssoftware"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/software-gestion-club-pickleball"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/fr/creer-tournoi-pickleball</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-torneo-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-pickleball-tournament"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-tournoi-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/pickleball-turnier-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-torneo-pickleball"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/de/padel-club-verwaltungssoftware</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/software-gestion-club-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/padel-club-management-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-gestion-club-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-club-verwaltungssoftware"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/software-gestion-club-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/de/padel-turnier-erstellen</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-torneo-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-padel-tournament"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-tournoi-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-turnier-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-torneo-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/de/padel-liga-erstellen</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-liga-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-padel-league"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-championnat-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-liga-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-liga-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/de/padel-platzbuchung-software</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/reservas-pistas-padel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/padel-court-booking-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-reservation-terrains-padel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/padel-platzbuchung-software"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/reservas-pistas-padel"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/de/pickleball-club-verwaltungssoftware</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/software-gestion-club-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/pickleball-club-management-software"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/logiciel-gestion-club-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/pickleball-club-verwaltungssoftware"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/software-gestion-club-pickleball"/>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/de/pickleball-turnier-erstellen</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://weloveracket.com/crear-torneo-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weloveracket.com/en/create-pickleball-tournament"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://weloveracket.com/fr/creer-tournoi-pickleball"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weloveracket.com/de/pickleball-turnier-erstellen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weloveracket.com/crear-torneo-pickleball"/>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
