@@ -103,7 +103,7 @@
       "per_year": "/year",
       "save": "Save {{percent}}%",
       "popular": "Most popular",
-      "included": "* All plans include 6 free weeks, plus onboarding and setup",
+      "included": "* All plans include 2 free months, plus onboarding and setup",
       "plans": {
         "starter": {
           "name": "1 or 2 courts",
@@ -140,13 +140,13 @@
       "club_q2": "What makes you different?",
       "club_a2": "We are approachable and we adapt to your needs. If you want a feature we do not have yet, just ask. We are like your local shop compared with a big supermarket.",
       "club_q3": "Is WeLoveRacket free?",
-      "club_a3": "Clubs get a 6-week free trial. After that, the price depends on how many courts your club has: between €29.90 and €49.90 a month.",
+      "club_a3": "Clubs get a 2-month free trial. After that, the price depends on how many courts your club has: between €29.90 and €49.90 a month.",
       "club_q4": "About bank details",
-      "club_a4": "You do not need to give any bank details during the 6-week trial. Afterwards, you pay with the payment method you prefer.",
+      "club_a4": "You do not need to give any bank details during the 2-month trial. Afterwards, you pay with the payment method you prefer.",
       "club_q5": "Is there a minimum contract?",
       "club_a5": "Not at all. You can delete your account and leave whenever you want. Although once you start with us, you will not want any other app.",
       "club_q6": "Why choose us?",
-      "club_a6": "We love sport and want to make a living from it. We think about what clubs need and we do not like the abuses of other platforms. Try WeLoveRacket for 6 weeks and then stay with us for a fair price.",
+      "club_a6": "We love sport and want to make a living from it. We think about what clubs need and we do not like the abuses of other platforms. Try WeLoveRacket for 2 months and then stay with us for a fair price.",
       "player_q1": "I'm a player. Is it free?",
       "player_a1": "It is completely free for players. Once you sign up, you can see the results of your league and tournament matches and your virtual wallet balance.",
       "player_q2": "Can I book courts?",
@@ -235,7 +235,7 @@
       "cta_small": "Start now for free",
       "cta_medium": "Request a free trial",
       "cta_large": "Sign up for free",
-      "trial_title": "6 weeks free",
+      "trial_title": "2 months free",
       "trial_text": "Try WeLoveRacket with no commitment. No card or PayPal needed. Cancel any time with one click. If you subscribe for a year, you get two extra months free."
     },
     "about": {

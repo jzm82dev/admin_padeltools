@@ -103,7 +103,7 @@
       "per_year": "/an",
       "save": "Économisez {{percent}} %",
       "popular": "Le plus choisi",
-      "included": "* Toutes les offres incluent 6 semaines gratuites, ainsi que la mise en route et la configuration",
+      "included": "* Toutes les offres incluent 2 mois gratuits, ainsi que la mise en route et la configuration",
       "plans": {
         "starter": {
           "name": "1 ou 2 terrains",
@@ -140,13 +140,13 @@
       "club_q2": "Qu'est-ce qui vous différencie ?",
       "club_a2": "Nous sommes proches de vous et nous nous adaptons à vos besoins. S'il vous manque une fonctionnalité, il suffit de nous la demander. Nous sommes comme le commerce de quartier face aux grandes surfaces.",
       "club_q3": "WeLoveRacket est-il gratuit ?",
-      "club_a3": "Les clubs ont une période d'essai de 6 semaines. Ensuite, le prix dépend du nombre de terrains de votre club : entre 29,90 € et 49,90 € par mois.",
+      "club_a3": "Les clubs ont une période d'essai de 2 mois. Ensuite, le prix dépend du nombre de terrains de votre club : entre 29,90 € et 49,90 € par mois.",
       "club_q4": "À propos des coordonnées bancaires",
-      "club_a4": "Aucune coordonnée bancaire n'est nécessaire pendant les 6 semaines d'essai. Ensuite, vous payez avec le moyen de paiement de votre choix.",
+      "club_a4": "Aucune coordonnée bancaire n'est nécessaire pendant les 2 mois d'essai. Ensuite, vous payez avec le moyen de paiement de votre choix.",
       "club_q5": "Y a-t-il un engagement ?",
       "club_a5": "Pas du tout. Vous pouvez supprimer votre compte et partir quand vous voulez. Mais une fois que vous aurez commencé avec nous, vous ne voudrez plus d'autre application.",
       "club_q6": "Pourquoi nous choisir ?",
-      "club_a6": "Nous aimons le sport et voulons en vivre. Nous pensons aux besoins des clubs et n'aimons pas les abus d'autres plateformes. Essayez WeLoveRacket pendant 6 semaines, puis restez avec nous pour un prix raisonnable.",
+      "club_a6": "Nous aimons le sport et voulons en vivre. Nous pensons aux besoins des clubs et n'aimons pas les abus d'autres plateformes. Essayez WeLoveRacket pendant 2 mois, puis restez avec nous pour un prix raisonnable.",
       "player_q1": "Je suis joueur, est-ce gratuit ?",
       "player_a1": "C'est entièrement gratuit pour les joueurs. Une fois inscrit, vous pouvez voir les résultats de vos matchs de ligues et de tournois ainsi que le solde de votre porte-monnaie virtuel.",
       "player_q2": "Puis-je réserver des terrains ?",
@@ -235,7 +235,7 @@
       "cta_small": "Commencer gratuitement",
       "cta_medium": "Demander un essai gratuit",
       "cta_large": "S'inscrire gratuitement",
-      "trial_title": "6 semaines gratuites",
+      "trial_title": "2 mois gratuits",
       "trial_text": "Essayez WeLoveRacket sans engagement. Ni carte ni PayPal nécessaires. Résiliez quand vous voulez en un clic. Si vous vous abonnez pour un an, vous profitez de deux mois supplémentaires offerts."
     },
     "about": {
