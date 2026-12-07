@@ -103,7 +103,7 @@
       "per_year": "/Jahr",
       "save": "Spare {{percent}} %",
       "popular": "Am beliebtesten",
-      "included": "* Alle Tarife beinhalten 6 Wochen gratis sowie Einrichtung und Konfiguration",
+      "included": "* Alle Tarife beinhalten 2 Monate gratis sowie Einrichtung und Konfiguration",
       "plans": {
         "starter": {
           "name": "1 oder 2 Plätze",
@@ -140,13 +140,13 @@
       "club_q2": "Was unterscheidet euch von anderen?",
       "club_a2": "Wir sind nah dran und passen uns deinen Bedürfnissen an. Wenn du eine Funktion möchtest, die es noch nicht gibt, sag uns einfach Bescheid. Wir sind wie der Laden um die Ecke im Vergleich zum großen Einkaufszentrum.",
       "club_q3": "Ist WeLoveRacket kostenlos?",
-      "club_a3": "Clubs können WeLoveRacket 6 Wochen lang testen. Danach hängt der Preis von der Anzahl der Plätze ab: zwischen 29,90 € und 49,90 € im Monat.",
+      "club_a3": "Clubs können WeLoveRacket 2 Monate lang testen. Danach hängt der Preis von der Anzahl der Plätze ab: zwischen 29,90 € und 49,90 € im Monat.",
       "club_q4": "Zu den Bankdaten",
-      "club_a4": "Während der 6 Testwochen brauchst du keine Bankdaten anzugeben. Danach bezahlst du mit der Zahlungsart, die dir am liebsten ist.",
+      "club_a4": "Während der 2 Testmonate brauchst du keine Bankdaten anzugeben. Danach bezahlst du mit der Zahlungsart, die dir am liebsten ist.",
       "club_q5": "Gibt es eine Mindestlaufzeit?",
       "club_a5": "Überhaupt nicht. Du kannst dein Konto löschen und gehen, wann du willst. Aber wenn du einmal mit uns angefangen hast, willst du keine andere App mehr.",
       "club_q6": "Warum wir?",
-      "club_a6": "Wir lieben den Sport und wollen davon leben. Wir denken an das, was Clubs brauchen, und mögen die Übertreibungen anderer Plattformen nicht. Teste WeLoveRacket 6 Wochen lang und bleib danach zu einem fairen Preis bei uns.",
+      "club_a6": "Wir lieben den Sport und wollen davon leben. Wir denken an das, was Clubs brauchen, und mögen die Übertreibungen anderer Plattformen nicht. Teste WeLoveRacket 2 Monate lang und bleib danach zu einem fairen Preis bei uns.",
       "player_q1": "Ich bin Spieler. Ist es kostenlos?",
       "player_a1": "Für Spieler ist es komplett kostenlos. Nach der Registrierung siehst du die Ergebnisse deiner Liga- und Turnierspiele und den Stand deines virtuellen Guthabens.",
       "player_q2": "Kann ich Plätze buchen?",
@@ -235,7 +235,7 @@
       "cta_small": "Jetzt kostenlos starten",
       "cta_medium": "Kostenlos testen",
       "cta_large": "Kostenlos buchen",
-      "trial_title": "6 Wochen gratis",
+      "trial_title": "2 Monate gratis",
       "trial_text": "Teste WeLoveRacket unverbindlich. Du brauchst weder Karte noch PayPal. Mit einem Klick jederzeit kündbar. Wenn du ein Jahresabo abschließt, schenken wir dir zwei weitere Monate."
     },
     "about": {
