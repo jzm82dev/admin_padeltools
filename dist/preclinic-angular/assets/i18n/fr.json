@@ -679,7 +679,13 @@
             "operation_not_permitted": "Opération non autorisée ",
             "cannot_save_changes": "Le tournoi a été configuré et ne peut plus être modifié. Pour le mettre à jour, réinitialisez le tournoi dans l'onglet Catégories.",
             "cannot_configure_tournament": "Les catégories en rouge ne sont pas encore configurées : les tableaux du tournoi ne peuvent donc pas être générés.",
-            "not_enough_courts": "Il n'y a pas assez de terrains, avec la durée prévue par match, pour programmer tous les matchs du tournoi. Veuillez modifier la durée par match dans l'onglet Informations générales."
+            "not_enough_courts": "Il n'y a pas assez de terrains, avec la durée prévue par match, pour programmer tous les matchs du tournoi. Veuillez modifier la durée par match dans l'onglet Informations générales.",
+            "schedule_warnings_title": "Le tableau est prêt, mais vérifiez certains horaires",
+            "schedule_warning_unscheduled": "Matchs sans horaire : {{n}}. Ils ne rentrent pas dans les jours, heures et terrains du tournoi.",
+            "schedule_warning_order": "Matchs programmés avant la fin du match d'où vient une paire : {{n}}.",
+            "schedule_warning_unavailable": "Matchs à des heures où une paire a indiqué ne pas pouvoir jouer : {{n}}.",
+            "schedule_warning_rest": "Matchs avec moins de 90 minutes de repos pour une paire : {{n}}.",
+            "schedule_warnings_hint": "Vous pouvez modifier l'heure de ces matchs à la main dans le tableau, ou ajouter des jours, des heures ou des terrains au tournoi et recréer le tableau."
         },
         "rounds": {
             "0": "Finale",
