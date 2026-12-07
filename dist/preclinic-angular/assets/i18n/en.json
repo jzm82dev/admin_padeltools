@@ -678,7 +678,13 @@
             "operation_not_permitted": "Operation not permitted ",
             "cannot_save_changes": "The tournament has been set up and no changes are allowed. If you want to update you must reset the tournament in the Categories tab.",
             "cannot_configure_tournament": "The categories in red have not yet been configured, so it is not yet possible to generate tournament tables.",
-            "not_enough_courts": "Not enough courts with the estimated time per match to allocate all matches in the tournament. Please change the time per match in the General Data tab."
+            "not_enough_courts": "Not enough courts with the estimated time per match to allocate all matches in the tournament. Please change the time per match in the General Data tab.",
+            "schedule_warnings_title": "The draw is ready, but check some times",
+            "schedule_warning_unscheduled": "Matches without a time: {{n}}. They do not fit in the tournament's days, hours and courts.",
+            "schedule_warning_order": "Matches scheduled before the match a pair comes from has finished: {{n}}.",
+            "schedule_warning_unavailable": "Matches at times when a pair said they cannot play: {{n}}.",
+            "schedule_warning_rest": "Matches with less than 90 minutes' rest for a pair: {{n}}.",
+            "schedule_warnings_hint": "You can change the time of those matches by hand in the draw, or add days, hours or courts to the tournament and create the draw again."
         },
         "rounds": {
             "0": "Final",

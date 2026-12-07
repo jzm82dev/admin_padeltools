@@ -679,7 +679,13 @@
             "operation_not_permitted": "Vorgang nicht erlaubt ",
             "cannot_save_changes": "Das Turnier wurde eingerichtet und kann nicht mehr geändert werden. Wenn du es aktualisieren möchtest, setze das Turnier im Tab Kategorien zurück.",
             "cannot_configure_tournament": "Die rot markierten Kategorien sind noch nicht eingerichtet, deshalb können die Tableaus des Turniers nicht erstellt werden.",
-            "not_enough_courts": "Mit der geplanten Zeit pro Spiel gibt es nicht genug Plätze, um alle Spiele des Turniers einzuteilen. Bitte ändere die Zeit pro Spiel im Tab Allgemeine Daten."
+            "not_enough_courts": "Mit der geplanten Zeit pro Spiel gibt es nicht genug Plätze, um alle Spiele des Turniers einzuteilen. Bitte ändere die Zeit pro Spiel im Tab Allgemeine Daten.",
+            "schedule_warnings_title": "Das Tableau ist erstellt, aber prüfe einige Zeiten",
+            "schedule_warning_unscheduled": "Spiele ohne Uhrzeit: {{n}}. Sie passen nicht in die Tage, Zeiten und Plätze des Turniers.",
+            "schedule_warning_order": "Spiele, die angesetzt sind, bevor das Spiel endet, aus dem ein Paar kommt: {{n}}.",
+            "schedule_warning_unavailable": "Spiele zu Zeiten, zu denen ein Paar angegeben hat, nicht spielen zu können: {{n}}.",
+            "schedule_warning_rest": "Spiele mit weniger als 90 Minuten Pause für ein Paar: {{n}}.",
+            "schedule_warnings_hint": "Du kannst die Uhrzeit dieser Spiele im Tableau von Hand ändern oder dem Turnier Tage, Zeiten oder Plätze hinzufügen und das Tableau neu erstellen."
         },
         "rounds": {
             "0": "Finale",

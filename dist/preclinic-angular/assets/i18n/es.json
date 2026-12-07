@@ -681,7 +681,13 @@
             "operation_not_permitted": "Operación no permitida ",
             "cannot_save_changes": "El torneo ha sido configurado y no se permite hacer cambios. Si quieres actualizar debes resetear el torneo en la pestaña de Categorías.",
             "cannot_configure_tournament": "Las categorías en rojo aún no se han configurado por lo que no se pueden generar los cuadros del torneo.",
-            "not_enough_courts": "No hay suficientes pistas con el tiempo estimado por partido para asignar todos los partidos del torneo. Por favor, cambia el tiempo por partido en la pestaña de Datos Generales."
+            "not_enough_courts": "No hay suficientes pistas con el tiempo estimado por partido para asignar todos los partidos del torneo. Por favor, cambia el tiempo por partido en la pestaña de Datos Generales.",
+            "schedule_warnings_title": "El cuadro está creado, pero revisa algunos horarios",
+            "schedule_warning_unscheduled": "Partidos sin hora: {{n}}. No caben en los días, horas y pistas del torneo.",
+            "schedule_warning_order": "Partidos con hora antes de que acabe el partido del que sale una pareja: {{n}}.",
+            "schedule_warning_unavailable": "Partidos en horas en que una pareja dijo que no puede jugar: {{n}}.",
+            "schedule_warning_rest": "Partidos con menos de 90 minutos de descanso para alguna pareja: {{n}}.",
+            "schedule_warnings_hint": "Puedes cambiar la hora de esos partidos a mano en el cuadro, o añadir días, horas o pistas al torneo y volver a crear el cuadro."
         },
         "rounds": {
             "0": "Final",
