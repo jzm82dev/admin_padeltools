@@ -31,7 +31,8 @@
       "privacy": "Política de privacidad",
       "cookies": "Política de cookies",
       "delete_account": "Borrar tu cuenta",
-      "copyright": "© {{year}} WeLoveRacket. Todos los derechos reservados."
+      "copyright": "© {{year}} WeLoveRacket. Todos los derechos reservados.",
+      "app": "Descarga la app"
     },
     "welcome": {
       "title": "¿Qué eres?",
@@ -136,7 +137,7 @@
       "heading_2": "FRECUENTES",
       "icon": "Icono de pregunta",
       "club_q1": "¿Hay app de WeLoveRacket?",
-      "club_a1": "Ahora mismo es una aplicación web que funciona en cualquier dispositivo. Muy pronto estará también la app para iOS y Android.",
+      "club_a1": "Sí. Tus jugadores tienen gratis la app WeLoveRacket para iPhone y Android: la encuentran en el App Store y en Google Play. Y tu equipo gestiona el club desde el navegador, en cualquier ordenador, tablet o móvil, sin instalar nada.",
       "club_q2": "¿Qué os diferencia del resto?",
       "club_a2": "Somos cercanos y nos adaptamos a tus necesidades. Si quieres una funcionalidad que aún no tenemos, basta con que nos la pidas. Somos como la tienda de tu barrio frente a las grandes superficies.",
       "club_q3": "¿WeLoveRacket es gratis?",
@@ -185,6 +186,14 @@
       "cancel_text": "Consulta tus reservas activas y cancélalas cuando lo necesites, según las normas de tu club.",
       "register_1": "¡Regístrate como",
       "register_2": "jugador o monitor!"
+    },
+    "app_section": {
+      "title": "La app WeLoveRacket",
+      "intro": "Todo lo de la web, en tu móvil y gratis. Con la misma cuenta, desde tu iPhone o tu Android:",
+      "item_1": "Reserva pista en tu club en unos segundos.",
+      "item_2": "Apúntate a ligas y torneos, solo o con tu pareja.",
+      "item_3": "Consulta tus partidos, resultados y clasificaciones.",
+      "item_4": "Recibe avisos de ligas y torneos nuevos, y un recordatorio antes de tu reserva."
     },
     "features": {
       "tag": "Características",

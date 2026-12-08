@@ -31,7 +31,8 @@
       "privacy": "Datenschutzerklärung",
       "cookies": "Cookie-Richtlinie",
       "delete_account": "Konto löschen",
-      "copyright": "© {{year}} WeLoveRacket. Alle Rechte vorbehalten."
+      "copyright": "© {{year}} WeLoveRacket. Alle Rechte vorbehalten.",
+      "app": "Lade die App herunter"
     },
     "welcome": {
       "title": "Wer bist du?",
@@ -136,7 +137,7 @@
       "heading_2": "FRAGEN",
       "icon": "Fragensymbol",
       "club_q1": "Gibt es eine WeLoveRacket-App?",
-      "club_a1": "Im Moment ist es eine Web-App, die auf jedem Gerät funktioniert. Die App für iOS und Android kommt sehr bald.",
+      "club_a1": "Ja. Deine Spieler bekommen die WeLoveRacket-App kostenlos für iPhone und Android, im App Store und bei Google Play. Und dein Team verwaltet den Club im Browser, auf jedem Computer, Tablet oder Handy, ohne etwas zu installieren.",
       "club_q2": "Was unterscheidet euch von anderen?",
       "club_a2": "Wir sind nah dran und passen uns deinen Bedürfnissen an. Wenn du eine Funktion möchtest, die es noch nicht gibt, sag uns einfach Bescheid. Wir sind wie der Laden um die Ecke im Vergleich zum großen Einkaufszentrum.",
       "club_q3": "Ist WeLoveRacket kostenlos?",
@@ -185,6 +186,14 @@
       "cancel_text": "Sieh dir deine aktiven Buchungen an und storniere sie bei Bedarf, nach den Regeln deines Clubs.",
       "register_1": "Registriere dich als",
       "register_2": "Spieler oder Trainer!"
+    },
+    "app_section": {
+      "title": "Die WeLoveRacket-App",
+      "intro": "Alles von der Website auf deinem Handy, kostenlos. Mit demselben Konto auf deinem iPhone oder Android-Gerät:",
+      "item_1": "Buche in Sekunden einen Platz in deinem Club.",
+      "item_2": "Melde dich für Ligen und Turniere an, allein oder mit deinem Partner.",
+      "item_3": "Sieh dir deine Spiele, Ergebnisse und Tabellen an.",
+      "item_4": "Erhalte Hinweise zu neuen Ligen und Turnieren und eine Erinnerung vor deiner Buchung."
     },
     "features": {
       "tag": "Funktionen",
