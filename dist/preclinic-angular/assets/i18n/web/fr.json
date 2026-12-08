@@ -31,7 +31,8 @@
       "privacy": "Politique de confidentialité",
       "cookies": "Politique de cookies",
       "delete_account": "Supprimer votre compte",
-      "copyright": "© {{year}} WeLoveRacket. Tous droits réservés."
+      "copyright": "© {{year}} WeLoveRacket. Tous droits réservés.",
+      "app": "Téléchargez l'application"
     },
     "welcome": {
       "title": "Qui êtes-vous ?",
@@ -136,7 +137,7 @@
       "heading_2": "FRÉQUENTES",
       "icon": "Icône de question",
       "club_q1": "Existe-t-il une application WeLoveRacket ?",
-      "club_a1": "Pour l'instant, c'est une application web qui fonctionne sur tous les appareils. L'application iOS et Android arrive très bientôt.",
+      "club_a1": "Oui. Vos joueurs disposent gratuitement de l'application WeLoveRacket pour iPhone et Android, sur l'App Store et Google Play. Et votre équipe gère le club depuis le navigateur, sur n'importe quel ordinateur, tablette ou mobile, sans rien installer.",
       "club_q2": "Qu'est-ce qui vous différencie ?",
       "club_a2": "Nous sommes proches de vous et nous nous adaptons à vos besoins. S'il vous manque une fonctionnalité, il suffit de nous la demander. Nous sommes comme le commerce de quartier face aux grandes surfaces.",
       "club_q3": "WeLoveRacket est-il gratuit ?",
@@ -185,6 +186,14 @@
       "cancel_text": "Consultez vos réservations en cours et annulez-les si besoin, selon les règles de votre club.",
       "register_1": "Inscrivez-vous comme",
       "register_2": "joueur ou entraîneur !"
+    },
+    "app_section": {
+      "title": "L'application WeLoveRacket",
+      "intro": "Tout le site, sur votre mobile et gratuitement. Avec le même compte, sur votre iPhone ou votre Android :",
+      "item_1": "Réservez un terrain dans votre club en quelques secondes.",
+      "item_2": "Inscrivez-vous aux championnats et aux tournois, seul ou avec votre partenaire.",
+      "item_3": "Consultez vos matchs, vos résultats et les classements.",
+      "item_4": "Recevez une alerte pour les nouveaux championnats et tournois, et un rappel avant votre réservation."
     },
     "features": {
       "tag": "Fonctionnalités",

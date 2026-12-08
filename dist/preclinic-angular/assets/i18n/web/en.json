@@ -31,7 +31,8 @@
       "privacy": "Privacy policy",
       "cookies": "Cookie policy",
       "delete_account": "Delete your account",
-      "copyright": "© {{year}} WeLoveRacket. All rights reserved."
+      "copyright": "© {{year}} WeLoveRacket. All rights reserved.",
+      "app": "Download the app"
     },
     "welcome": {
       "title": "Who are you?",
@@ -136,7 +137,7 @@
       "heading_2": "ASKED QUESTIONS",
       "icon": "Question icon",
       "club_q1": "Is there a WeLoveRacket app?",
-      "club_a1": "Right now it is a web app that works on any device. The iOS and Android app is coming very soon.",
+      "club_a1": "Yes. Your players get the WeLoveRacket app for free on iPhone and Android, from the App Store and Google Play. And your team runs the club from the browser on any computer, tablet or phone, with nothing to install.",
       "club_q2": "What makes you different?",
       "club_a2": "We are approachable and we adapt to your needs. If you want a feature we do not have yet, just ask. We are like your local shop compared with a big supermarket.",
       "club_q3": "Is WeLoveRacket free?",
@@ -185,6 +186,14 @@
       "cancel_text": "See your active bookings and cancel them when you need to, following your club's rules.",
       "register_1": "Sign up as a",
       "register_2": "player or coach!"
+    },
+    "app_section": {
+      "title": "The WeLoveRacket app",
+      "intro": "Everything on the website, on your phone and for free. With the same account, on your iPhone or Android:",
+      "item_1": "Book a court at your club in seconds.",
+      "item_2": "Sign up for leagues and tournaments, on your own or with your partner.",
+      "item_3": "Check your matches, results and standings.",
+      "item_4": "Get notified about new leagues and tournaments, and a reminder before your booking."
     },
     "features": {
       "tag": "Features",
