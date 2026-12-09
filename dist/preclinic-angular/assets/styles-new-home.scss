@@ -362,6 +362,25 @@ hr{
   position: relative;
 }
 
+/* Parallax de las portadas (shared/media/parallax.ts): solo con `parallax-on`, que no se pone
+   con «reducir movimiento». Las líneas van más despacio que el texto; el fondo se amplía un 25 %
+   para que al moverse no asome el borde. */
+.parallax-on {
+  .back-img-3,
+  .back-img-4 {
+    overflow: hidden;
+  }
+
+  .back-img-3::before,
+  .back-img-4::before {
+    transform: translate3d(0, var(--lines-shift, 0px), 0) scale(1.25);
+  }
+
+  .gif video {
+    will-change: transform;
+  }
+}
+
 
 .faq_container {
   max-width: 1400px;
