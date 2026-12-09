@@ -685,7 +685,12 @@
             "schedule_warning_order": "Spiele, die angesetzt sind, bevor das Spiel endet, aus dem ein Paar kommt: {{n}}.",
             "schedule_warning_unavailable": "Spiele zu Zeiten, zu denen ein Paar angegeben hat, nicht spielen zu können: {{n}}.",
             "schedule_warning_rest": "Spiele mit weniger als 90 Minuten Pause für ein Paar: {{n}}.",
-            "schedule_warnings_hint": "Du kannst die Uhrzeit dieser Spiele im Tableau von Hand ändern oder dem Turnier Tage, Zeiten oder Plätze hinzufügen und das Tableau neu erstellen."
+            "schedule_warnings_hint": "Du kannst die Uhrzeit dieser Spiele im Tableau von Hand ändern oder dem Turnier Tage, Zeiten oder Plätze hinzufügen und das Tableau neu erstellen.",
+            "match_conflicts_title": "Prüfe die Uhrzeit dieses Spiels:",
+            "match_conflict_overlap": "Ein weiteres Spiel zur selben Zeit für {{players}}: {{category}}, {{date}} um {{time}}.",
+            "match_conflict_rest": "Weniger als 90 Minuten Pause für {{players}}: {{category}}, {{date}} um {{time}}.",
+            "match_conflict_unavailable": "Das Paar {{players}} kann zu dieser Uhrzeit nicht spielen.",
+            "match_conflicts_saved": "Sieh dir die Hinweise oben auf der Seite an."
         },
         "rounds": {
             "0": "Finale",

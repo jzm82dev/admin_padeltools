@@ -687,7 +687,12 @@
             "schedule_warning_order": "Partidos con hora antes de que acabe el partido del que sale una pareja: {{n}}.",
             "schedule_warning_unavailable": "Partidos en horas en que una pareja dijo que no puede jugar: {{n}}.",
             "schedule_warning_rest": "Partidos con menos de 90 minutos de descanso para alguna pareja: {{n}}.",
-            "schedule_warnings_hint": "Puedes cambiar la hora de esos partidos a mano en el cuadro, o añadir días, horas o pistas al torneo y volver a crear el cuadro."
+            "schedule_warnings_hint": "Puedes cambiar la hora de esos partidos a mano en el cuadro, o añadir días, horas o pistas al torneo y volver a crear el cuadro.",
+            "match_conflicts_title": "Revisa el horario de este partido:",
+            "match_conflict_overlap": "Otro partido a la misma hora para {{players}}: {{category}}, {{date}} a las {{time}}.",
+            "match_conflict_rest": "Menos de 90 minutos de descanso para {{players}}: {{category}}, {{date}} a las {{time}}.",
+            "match_conflict_unavailable": "La pareja {{players}} no puede jugar a esta hora.",
+            "match_conflicts_saved": "Revisa los avisos del principio de la página."
         },
         "rounds": {
             "0": "Final",

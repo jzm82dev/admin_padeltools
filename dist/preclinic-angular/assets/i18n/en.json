@@ -684,7 +684,12 @@
             "schedule_warning_order": "Matches scheduled before the match a pair comes from has finished: {{n}}.",
             "schedule_warning_unavailable": "Matches at times when a pair said they cannot play: {{n}}.",
             "schedule_warning_rest": "Matches with less than 90 minutes' rest for a pair: {{n}}.",
-            "schedule_warnings_hint": "You can change the time of those matches by hand in the draw, or add days, hours or courts to the tournament and create the draw again."
+            "schedule_warnings_hint": "You can change the time of those matches by hand in the draw, or add days, hours or courts to the tournament and create the draw again.",
+            "match_conflicts_title": "Check this match's schedule:",
+            "match_conflict_overlap": "Another match at the same time for {{players}}: {{category}}, {{date}} at {{time}}.",
+            "match_conflict_rest": "Less than 90 minutes' rest for {{players}}: {{category}}, {{date}} at {{time}}.",
+            "match_conflict_unavailable": "The pair {{players}} can't play at this time.",
+            "match_conflicts_saved": "Check the warnings at the top of the page."
         },
         "rounds": {
             "0": "Final",
