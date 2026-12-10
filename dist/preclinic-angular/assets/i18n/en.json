@@ -167,6 +167,8 @@
         "status_open_inscriptions": "Open for registration",
         "status_finished": "Finished",
         "status_in_play": "In progress",
+        "status_registration_closed": "Registration closed",
+        "status_registration_upcoming": "Registration opens soon",
         "dashboard": "Dashboard",
         "club": "Club",
         "court_type": "Type of court",
