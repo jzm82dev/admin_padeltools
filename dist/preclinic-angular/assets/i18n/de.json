@@ -169,6 +169,8 @@
         "status_open_inscriptions": "Anmeldung offen",
         "status_finished": "Beendet",
         "status_in_play": "Läuft",
+        "status_registration_closed": "Anmeldung geschlossen",
+        "status_registration_upcoming": "Anmeldung bald offen",
         "dashboard": "Dashboard",
         "club": "Club",
         "court_type": "Platzart",

@@ -169,6 +169,8 @@
         "status_open_inscriptions": "Inscriptions ouvertes",
         "status_finished": "Terminé",
         "status_in_play": "En cours",
+        "status_registration_closed": "Inscriptions closes",
+        "status_registration_upcoming": "Inscriptions bientôt ouvertes",
         "dashboard": "Tableau de bord",
         "club": "Club",
         "court_type": "Type de terrain",

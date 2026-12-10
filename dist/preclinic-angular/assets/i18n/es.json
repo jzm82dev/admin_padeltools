@@ -169,6 +169,8 @@
         "status_open_inscriptions": "Abierto Inscripciones",
         "status_finished": "Finalizado",
         "status_in_play": "En juego",
+        "status_registration_closed": "Inscripción cerrada",
+        "status_registration_upcoming": "Inscripción próximamente",
         "dashboard": "Dashboard",
         "club": "Club",
         "court_type": "Tipo de pista",
