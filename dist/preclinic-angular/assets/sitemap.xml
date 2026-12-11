@@ -403,6 +403,79 @@
     <changefreq>monthly</changefreq>
     <priority>0.1</priority>
   </url>
+  <!-- Guías para organizar torneos y cuadros por número de parejas (solo en español). -->
+  <url>
+    <loc>https://weloveracket.com/como-organizar-torneo-padel</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-padel-6-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-padel-8-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-padel-10-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-padel-12-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-padel-16-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/como-organizar-torneo-pickleball</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-pickleball-6-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-pickleball-8-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-pickleball-10-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-pickleball-12-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://weloveracket.com/cuadro-torneo-pickleball-16-parejas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <!-- Fichas de los clubes: las crea scripts/seo-pages.js al desplegar. -->
   <url>
     <loc>https://weloveracket.com/club/granada-sport-padel</loc>
