@@ -370,6 +370,7 @@
       }
     },
     "listings": {
+      "by_city": "Pistas por ciudad:",
       "clubs": "Clubes",
       "leagues": "Ligas",
       "tournaments": "Torneos",
@@ -382,6 +383,7 @@
       "courts": "Nº pistas"
     },
     "club_pages": {
+      "more_in_city": "Más clubes en {{city}}",
       "about_us": "Sobre nosotros",
       "competitions": "Competiciones",
       "go_to_tournaments": "IR A LOS TORNEOS",

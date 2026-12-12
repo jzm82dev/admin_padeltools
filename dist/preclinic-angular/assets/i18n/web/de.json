@@ -370,6 +370,7 @@
       }
     },
     "listings": {
+      "by_city": "Plätze nach Stadt:",
       "clubs": "Clubs",
       "leagues": "Ligen",
       "tournaments": "Turniere",
@@ -382,6 +383,7 @@
       "courts": "Plätze"
     },
     "club_pages": {
+      "more_in_city": "Weitere Clubs in {{city}}",
       "about_us": "Über uns",
       "competitions": "Wettbewerbe",
       "go_to_tournaments": "ZU DEN TURNIEREN",

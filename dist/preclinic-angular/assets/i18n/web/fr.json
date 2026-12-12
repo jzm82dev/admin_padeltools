@@ -370,6 +370,7 @@
       }
     },
     "listings": {
+      "by_city": "Terrains par ville :",
       "clubs": "Clubs",
       "leagues": "Ligues",
       "tournaments": "Tournois",
@@ -382,6 +383,7 @@
       "courts": "Terrains"
     },
     "club_pages": {
+      "more_in_city": "Plus de clubs à {{city}}",
       "about_us": "À propos",
       "competitions": "Compétitions",
       "go_to_tournaments": "VOIR LES TOURNOIS",
