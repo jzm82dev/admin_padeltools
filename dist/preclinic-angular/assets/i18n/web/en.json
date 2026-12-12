@@ -100,6 +100,7 @@
       "annual": "Yearly",
       "per_month": "/month",
       "per_year": "/year",
+      "vat_included": "VAT included",
       "save": "Save {{percent}}%",
       "popular": "Most popular",
       "included": "* All plans include 2 free months, plus onboarding and setup",

@@ -100,6 +100,7 @@
       "annual": "Annuel",
       "per_month": "/mois",
       "per_year": "/an",
+      "vat_included": "TVA incluse",
       "save": "Économisez {{percent}} %",
       "popular": "Le plus choisi",
       "included": "* Toutes les offres incluent 2 mois gratuits, ainsi que la mise en route et la configuration",

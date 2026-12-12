@@ -100,6 +100,7 @@
       "annual": "Jährlich",
       "per_month": "/Monat",
       "per_year": "/Jahr",
+      "vat_included": "inkl. MwSt.",
       "save": "Spare {{percent}} %",
       "popular": "Am beliebtesten",
       "included": "* Alle Tarife beinhalten 2 Monate gratis sowie Einrichtung und Konfiguration",
