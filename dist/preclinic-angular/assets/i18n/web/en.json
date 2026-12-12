@@ -370,6 +370,7 @@
       }
     },
     "listings": {
+      "by_city": "Courts by city:",
       "clubs": "Clubs",
       "leagues": "Leagues",
       "tournaments": "Tournaments",
@@ -382,6 +383,7 @@
       "courts": "Courts"
     },
     "club_pages": {
+      "more_in_city": "More clubs in {{city}}",
       "about_us": "About us",
       "competitions": "Competitions",
       "go_to_tournaments": "GO TO TOURNAMENTS",
