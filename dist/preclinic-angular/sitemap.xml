@@ -497,6 +497,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- Guía para quien va a abrir un club: cuánto cuesta (solo en español). -->
+  <url>
+    <loc>https://weloveracket.com/cuanto-cuesta-montar-club-padel</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <!-- Fichas de los clubes: las crea scripts/seo-pages.js al desplegar. -->
   <url>
     <loc>https://weloveracket.com/club/granada-sport-padel</loc>
