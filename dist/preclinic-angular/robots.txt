@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://weloveracket.com/sitemap.xml
+# Clubes, ciudades y torneos, siempre al día: lo da la API, sin desplegar la web.
+Sitemap: https://api.weloveracket.com/api/public/sitemap.xml
