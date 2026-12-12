@@ -565,7 +565,7 @@
   </url>
   <!-- Páginas por ciudad: las crea scripts/seo-pages.js al desplegar. -->
   <url>
-    <loc>https://weloveracket.com/pistas/merida-badajoz</loc>
+    <loc>https://weloveracket.com/pistas/merida</loc>
     <lastmod>2025-02-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
