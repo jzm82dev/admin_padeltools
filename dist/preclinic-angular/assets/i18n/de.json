@@ -372,6 +372,7 @@
         }
     },
     "monitors": {
+        "outside_club_hours": "Der Kurs muss an diesem Tag innerhalb der Öffnungszeiten des Clubs beginnen und enden.",
         "monitors": "Trainer",
         "monitor_list": "Trainerliste",
         "name": "Vorname",

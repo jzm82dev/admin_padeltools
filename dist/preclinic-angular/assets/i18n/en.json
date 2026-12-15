@@ -370,6 +370,7 @@
         }
     },
     "monitors": {
+        "outside_club_hours": "The class must start and end within the club's opening hours that day.",
         "monitors": "Monitors",
         "monitor_list": "List of Monitors",
         "name": "Name",

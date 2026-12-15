@@ -372,6 +372,7 @@
         }
     },
     "monitors": {
+        "outside_club_hours": "Le cours doit commencer et se terminer pendant les horaires d'ouverture du club ce jour-là.",
         "monitors": "Entraîneurs",
         "monitor_list": "Liste des entraîneurs",
         "name": "Prénom",

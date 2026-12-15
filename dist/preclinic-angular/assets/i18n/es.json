@@ -373,6 +373,7 @@
         }
     },
     "monitors": {
+        "outside_club_hours": "La clase tiene que empezar y terminar dentro del horario del club ese día.",
         "monitors": "Monitores",
         "monitor_list": "Listado de Monitores",
         "name": "Nombre",
