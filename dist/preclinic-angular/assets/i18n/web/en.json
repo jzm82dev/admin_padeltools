@@ -404,6 +404,23 @@
       "avg": "AVG",
       "playoffs": "Playoffs",
       "register_in": "Register in {{category}}"
+    },
+    "online_payment": {
+      "title": "Pay for your booking",
+      "amount": "Amount:",
+      "time_left": "We are holding the court while you pay: {{time}}",
+      "checking": "Confirming the payment…",
+      "paid": "Payment done. Your booking is confirmed and you will get it by email.",
+      "slow": "We are still confirming the payment. You will get an email as soon as it is done.",
+      "expired": "The time to pay has run out and the court is free again. If anything was charged, it is refunded automatically.",
+      "pay": "Pay {{amount}}",
+      "secure": "The payment is handled securely by Stripe; WeLoveRacket never sees your card details.",
+      "refund": "If you cancel within the club's deadline, you get the full amount back.",
+      "pay_at_club": "Book and pay at the club",
+      "pay_now": "Pay now",
+      "continue": "Continue to payment",
+      "retry": "Try again",
+      "error": "The payment could not be prepared. Please try again in a few minutes."
     }
   }
 }

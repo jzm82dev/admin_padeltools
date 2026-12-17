@@ -50,6 +50,7 @@
             "book_phone": "Pour réserver",
             "phone": "Téléphone",
             "booking": "Réservations",
+            "online_payments": "Paiements en ligne",
             "coaches": "Entraîneurs"
         },
         "club_information": {
@@ -1091,5 +1092,35 @@
         "col_result": "Résultat",
         "automatic": "Automatique",
         "result": "{{sent}} téléphones · {{recipients}} membres"
+    },
+    "online_payments": {
+        "title": "Paiements en ligne avec Stripe",
+        "intro": "Les joueurs peuvent payer le terrain par carte, Apple Pay ou Google Pay en réservant sur le site ou dans l'application. L'argent va directement sur le compte Stripe du club.",
+        "forbidden": "Seul l'administrateur du club peut configurer les paiements en ligne.",
+        "off": "Les paiements en ligne ne sont pas encore disponibles. Nous vous préviendrons quand vous pourrez les activer.",
+        "connect_text": "Pour encaisser, le club a besoin d'un compte Stripe. Stripe vous demandera les informations du club, de la personne responsable et le compte bancaire où recevoir l'argent.",
+        "connect_button": "Se connecter à Stripe",
+        "connecting": "Ouverture de Stripe…",
+        "more_info": "Stripe a besoin de plus d'informations pour que le club puisse encaisser.",
+        "pending": "Stripe vérifie les informations du club. Cela prend généralement quelques minutes.",
+        "complete_button": "Compléter sur Stripe",
+        "refresh_button": "Actualiser l'état",
+        "ready": "Le compte Stripe du club est prêt à encaisser.",
+        "more_info_ready": "Stripe demande plus d'informations sur le club. Complétez-les rapidement pour continuer à encaisser.",
+        "payout_failed": "Stripe n'a pas pu envoyer l'argent sur le compte bancaire du club. Vérifiez les coordonnées bancaires dans votre tableau de bord Stripe.",
+        "dashboard_link": "Ouvrir mon tableau de bord Stripe (paiements, remboursements et virements)",
+        "mode_title": "Comment les réservations sont-elles payées ?",
+        "mode_none": "Sans paiement en ligne",
+        "mode_none_text": "Les joueurs réservent et paient au club, comme jusqu'à présent.",
+        "mode_optional": "Paiement en ligne facultatif",
+        "mode_optional_text": "En réservant, le joueur choisit de payer tout de suite ou au club.",
+        "mode_mandatory": "Paiement en ligne obligatoire",
+        "mode_mandatory_text": "On ne peut réserver qu'en payant tout de suite.",
+        "how_title": "Comment ça marche",
+        "how_money": "L'argent va sur le compte Stripe du club et Stripe le vire sur sa banque. WeLoveRacket ne prend aucune commission par réservation ; Stripe prend la sienne sur chaque paiement.",
+        "how_prices": "Le montant vient du prix du créneau ou des prix de chaque terrain (onglet Réservations). Une réservation sans prix ne peut pas être payée en ligne.",
+        "how_refund": "Si le joueur annule dans les délais, il est remboursé à 100 % automatiquement.",
+        "how_hold": "Pendant que le joueur paie, le terrain est bloqué 10 minutes. S'il ne paie pas, il redevient libre.",
+        "error": "L'opération n'a pas pu aboutir. Réessayez dans quelques minutes."
     }
 }

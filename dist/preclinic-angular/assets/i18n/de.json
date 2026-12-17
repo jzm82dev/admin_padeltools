@@ -50,6 +50,7 @@
             "book_phone": "Zum Buchen",
             "phone": "Telefon",
             "booking": "Buchungen",
+            "online_payments": "Online-Zahlungen",
             "coaches": "Trainer"
         },
         "club_information": {
@@ -1091,5 +1092,35 @@
         "col_result": "Ergebnis",
         "automatic": "Automatisch",
         "result": "{{sent}} Handys · {{recipients}} Mitglieder"
+    },
+    "online_payments": {
+        "title": "Online-Zahlungen mit Stripe",
+        "intro": "Spieler können den Platz bei der Buchung auf der Website oder in der App mit Karte, Apple Pay oder Google Pay bezahlen. Das Geld geht direkt auf das Stripe-Konto des Clubs.",
+        "forbidden": "Nur der Administrator des Clubs kann Online-Zahlungen einrichten.",
+        "off": "Online-Zahlungen sind noch nicht verfügbar. Wir sagen Ihnen Bescheid, sobald Sie sie aktivieren können.",
+        "connect_text": "Um Zahlungen zu erhalten, braucht der Club ein Stripe-Konto. Stripe fragt nach den Daten des Clubs, der verantwortlichen Person und dem Bankkonto, auf das das Geld gehen soll.",
+        "connect_button": "Mit Stripe verbinden",
+        "connecting": "Stripe wird geöffnet…",
+        "more_info": "Stripe braucht weitere Angaben, bevor der Club Zahlungen erhalten kann.",
+        "pending": "Stripe prüft die Angaben des Clubs. Das dauert meist nur wenige Minuten.",
+        "complete_button": "Bei Stripe vervollständigen",
+        "refresh_button": "Status aktualisieren",
+        "ready": "Das Stripe-Konto des Clubs ist bereit, Zahlungen zu erhalten.",
+        "more_info_ready": "Stripe benötigt weitere Angaben zum Club. Ergänzen Sie sie bald, damit die Zahlungen weiterlaufen.",
+        "payout_failed": "Stripe konnte das Geld nicht auf das Bankkonto des Clubs überweisen. Prüfen Sie die Bankdaten in Ihrem Stripe-Dashboard.",
+        "dashboard_link": "Mein Stripe-Dashboard öffnen (Zahlungen, Erstattungen und Auszahlungen)",
+        "mode_title": "Wie werden Buchungen bezahlt?",
+        "mode_none": "Keine Online-Zahlung",
+        "mode_none_text": "Spieler buchen und zahlen im Club, wie bisher.",
+        "mode_optional": "Online-Zahlung optional",
+        "mode_optional_text": "Bei der Buchung wählt der Spieler, ob er sofort oder im Club zahlt.",
+        "mode_mandatory": "Online-Zahlung Pflicht",
+        "mode_mandatory_text": "Buchen ist nur mit sofortiger Zahlung möglich.",
+        "how_title": "So funktioniert es",
+        "how_money": "Das Geld geht auf das Stripe-Konto des Clubs, und Stripe überweist es auf seine Bank. WeLoveRacket nimmt keine Buchungsgebühr; Stripe berechnet seine eigene Gebühr pro Zahlung.",
+        "how_prices": "Der Betrag ergibt sich aus dem Preis des Zeitfensters oder den Preisen jedes Platzes (Reiter Buchungen). Eine Buchung ohne Preis kann nicht online bezahlt werden.",
+        "how_refund": "Storniert der Spieler rechtzeitig, bekommt er automatisch 100 % zurück.",
+        "how_hold": "Während der Spieler bezahlt, wird der Platz 10 Minuten reserviert. Zahlt er nicht, wird er wieder frei.",
+        "error": "Der Vorgang konnte nicht abgeschlossen werden. Bitte versuchen Sie es in ein paar Minuten erneut."
     }
 }

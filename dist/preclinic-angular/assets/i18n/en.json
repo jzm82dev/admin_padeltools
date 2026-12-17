@@ -50,6 +50,7 @@
             "book_phone": "For booking",
             "phone": "Telephone number",
             "booking": "Bookings",
+            "online_payments": "Online payments",
             "coaches": "Coaches"
         },
         "club_information": {
@@ -1089,5 +1090,35 @@
         "col_result": "Result",
         "automatic": "Automatic",
         "result": "{{sent}} phones · {{recipients}} members"
+    },
+    "online_payments": {
+        "title": "Online payments with Stripe",
+        "intro": "Players can pay for the court by card, Apple Pay or Google Pay when they book on the website or in the app. The money goes straight to the club's Stripe account.",
+        "forbidden": "Only the club administrator can set up online payments.",
+        "off": "Online payments are not available yet. We will let you know when you can turn them on.",
+        "connect_text": "To take payments, the club needs a Stripe account. Stripe will ask for the club's details, the person in charge and the bank account where you want to receive the money.",
+        "connect_button": "Connect with Stripe",
+        "connecting": "Opening Stripe…",
+        "more_info": "Stripe needs more details before the club can take payments.",
+        "pending": "Stripe is reviewing the club's details. It usually takes a few minutes.",
+        "complete_button": "Complete on Stripe",
+        "refresh_button": "Refresh status",
+        "ready": "The club's Stripe account is ready to take payments.",
+        "more_info_ready": "Stripe is asking for more details about the club. Complete them soon so payments keep working.",
+        "payout_failed": "Stripe could not send the money to the club's bank account. Check the bank details in your Stripe dashboard.",
+        "dashboard_link": "Open my Stripe dashboard (payments, refunds and payouts)",
+        "mode_title": "How are bookings paid?",
+        "mode_none": "No online payment",
+        "mode_none_text": "Players book and pay at the club, as they do now.",
+        "mode_optional": "Optional online payment",
+        "mode_optional_text": "When booking, the player chooses to pay now or at the club.",
+        "mode_mandatory": "Online payment required",
+        "mode_mandatory_text": "Players can only book by paying straight away.",
+        "how_title": "How it works",
+        "how_money": "The money goes to the club's Stripe account and Stripe transfers it to the club's bank. WeLoveRacket takes no booking fee; Stripe charges its own fee on each payment.",
+        "how_prices": "The amount comes from the time slot price or from each court's prices (Bookings tab). A booking with no price cannot be paid online.",
+        "how_refund": "If the player cancels in time, they get 100% back automatically.",
+        "how_hold": "While the player pays, the court is held for 10 minutes. If they don't pay, it becomes free again.",
+        "error": "The operation could not be completed. Please try again in a few minutes."
     }
 }
