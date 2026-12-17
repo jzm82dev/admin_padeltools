@@ -404,6 +404,23 @@
       "avg": "AVG",
       "playoffs": "Phases finales",
       "register_in": "Inscription en {{category}}"
+    },
+    "online_payment": {
+      "title": "Payer la réservation",
+      "amount": "Montant :",
+      "time_left": "Nous vous gardons le terrain pendant le paiement : {{time}}",
+      "checking": "Confirmation du paiement…",
+      "paid": "Paiement effectué. Votre réservation est confirmée et vous la recevrez par e-mail.",
+      "slow": "Nous terminons la confirmation du paiement. Vous recevrez un e-mail dès que ce sera fait.",
+      "expired": "Le temps pour payer est écoulé et le terrain est de nouveau libre. Si un montant a été débité, il est remboursé automatiquement.",
+      "pay": "Payer {{amount}}",
+      "secure": "Le paiement est géré en toute sécurité par Stripe ; WeLoveRacket ne voit jamais les données de votre carte.",
+      "refund": "Si vous annulez dans les délais du club, le montant total vous est remboursé.",
+      "pay_at_club": "Réserver et payer au club",
+      "pay_now": "Payer maintenant",
+      "continue": "Continuer vers le paiement",
+      "retry": "Réessayer",
+      "error": "Le paiement n'a pas pu être préparé. Réessayez dans quelques minutes."
     }
   }
 }

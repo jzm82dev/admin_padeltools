@@ -50,6 +50,7 @@
             "book_phone": "Para reservas",
             "phone": "Teléfono",
             "booking": "Reservas",
+            "online_payments": "Cobros online",
             "coaches": "Monitores"
         },
         "club_information": {
@@ -1094,5 +1095,35 @@
         "col_result": "Resultado",
         "automatic": "Automático",
         "result": "{{sent}} móviles · {{recipients}} socios"
+    },
+    "online_payments": {
+        "title": "Cobros online con Stripe",
+        "intro": "Los jugadores pueden pagar la pista con tarjeta, Apple Pay o Google Pay al reservar en la web y en la app. El dinero va directo a la cuenta de Stripe del club.",
+        "forbidden": "Solo el administrador del club puede configurar los cobros online.",
+        "off": "Los cobros online todavía no están disponibles. Te avisaremos cuando puedas activarlos.",
+        "connect_text": "Para cobrar, el club necesita una cuenta de Stripe. Stripe te pedirá los datos del club, de la persona responsable y la cuenta bancaria donde quieres recibir el dinero.",
+        "connect_button": "Conectar con Stripe",
+        "connecting": "Abriendo Stripe…",
+        "more_info": "Stripe necesita más datos para que el club pueda cobrar.",
+        "pending": "Stripe está revisando los datos del club. Suele tardar unos minutos.",
+        "complete_button": "Completar en Stripe",
+        "refresh_button": "Actualizar estado",
+        "ready": "La cuenta de Stripe del club está lista para cobrar.",
+        "more_info_ready": "Stripe pide más datos del club. Complétalos pronto para no dejar de cobrar.",
+        "payout_failed": "Stripe no ha podido enviar el dinero a la cuenta bancaria del club. Revisa los datos bancarios en tu panel de Stripe.",
+        "dashboard_link": "Abrir mi panel de Stripe (pagos, devoluciones y transferencias)",
+        "mode_title": "¿Cómo se pagan las reservas?",
+        "mode_none": "Sin pago online",
+        "mode_none_text": "Los jugadores reservan y pagan en el club, como hasta ahora.",
+        "mode_optional": "Pago online opcional",
+        "mode_optional_text": "Al reservar, el jugador elige si paga ya o en el club.",
+        "mode_mandatory": "Pago online obligatorio",
+        "mode_mandatory_text": "Solo se puede reservar pagando en el momento.",
+        "how_title": "Cómo funciona",
+        "how_money": "El dinero va a la cuenta de Stripe del club y Stripe lo transfiere a su banco. WeLoveRacket no cobra comisión por reserva; Stripe cobra la suya por cada pago.",
+        "how_prices": "El importe sale del precio de la franja o de los precios de cada pista (pestaña Reservas). Una reserva sin precio no se puede pagar online.",
+        "how_refund": "Si el jugador cancela dentro del plazo, se le devuelve el 100 % automáticamente.",
+        "how_hold": "Mientras el jugador paga, la pista queda apartada 10 minutos. Si no paga, vuelve a quedar libre.",
+        "error": "No se ha podido completar la operación. Inténtalo de nuevo en unos minutos."
     }
 }

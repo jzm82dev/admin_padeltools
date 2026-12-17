@@ -404,6 +404,23 @@
       "avg": "AVG",
       "playoffs": "Playoffs",
       "register_in": "Anmeldung für {{category}}"
+    },
+    "online_payment": {
+      "title": "Buchung bezahlen",
+      "amount": "Betrag:",
+      "time_left": "Wir halten den Platz für Sie frei, während Sie bezahlen: {{time}}",
+      "checking": "Zahlung wird bestätigt…",
+      "paid": "Zahlung erfolgt. Ihre Buchung ist bestätigt und Sie erhalten sie per E-Mail.",
+      "slow": "Wir bestätigen die Zahlung noch. Sie erhalten eine E-Mail, sobald es erledigt ist.",
+      "expired": "Die Zeit zum Bezahlen ist abgelaufen und der Platz ist wieder frei. Falls etwas abgebucht wurde, wird es automatisch erstattet.",
+      "pay": "{{amount}} bezahlen",
+      "secure": "Die Zahlung wird sicher von Stripe abgewickelt; WeLoveRacket sieht Ihre Kartendaten nie.",
+      "refund": "Wenn Sie innerhalb der Frist des Clubs stornieren, erhalten Sie den vollen Betrag zurück.",
+      "pay_at_club": "Buchen und im Club bezahlen",
+      "pay_now": "Jetzt bezahlen",
+      "continue": "Weiter zur Zahlung",
+      "retry": "Erneut versuchen",
+      "error": "Die Zahlung konnte nicht vorbereitet werden. Bitte versuchen Sie es in ein paar Minuten erneut."
     }
   }
 }

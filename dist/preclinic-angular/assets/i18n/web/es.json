@@ -404,6 +404,23 @@
       "avg": "AVG",
       "playoffs": "Playoffs",
       "register_in": "Inscripción en {{category}}"
+    },
+    "online_payment": {
+      "title": "Pagar la reserva",
+      "amount": "Importe:",
+      "time_left": "Te guardamos la pista mientras pagas: {{time}}",
+      "checking": "Confirmando el pago…",
+      "paid": "Pago hecho. Tu reserva está confirmada y te llegará por correo.",
+      "slow": "Estamos terminando de confirmar el pago. Te llegará un correo en cuanto esté.",
+      "expired": "Se ha acabado el tiempo para pagar y la pista ha quedado libre. Si se llegó a cobrar algo, se devuelve automáticamente.",
+      "pay": "Pagar {{amount}}",
+      "secure": "El pago lo gestiona Stripe de forma segura; WeLoveRacket no ve los datos de tu tarjeta.",
+      "refund": "Si cancelas dentro del plazo del club, se te devuelve el importe completo.",
+      "pay_at_club": "Reservar y pagar en el club",
+      "pay_now": "Pagar ahora",
+      "continue": "Continuar al pago",
+      "retry": "Volver a intentarlo",
+      "error": "No se ha podido preparar el pago. Inténtalo de nuevo en unos minutos."
     }
   }
 }
