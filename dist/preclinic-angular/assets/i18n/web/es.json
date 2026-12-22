@@ -407,6 +407,7 @@
     },
     "booking_session": {
       "title": "Reservas con tu cuenta",
+      "join_title": "Te apuntas con tu cuenta",
       "not_you": "¿No eres tú? Usar otra cuenta",
       "expired": "Tu sesión ha caducado. Vuelve a entrar para reservar.",
       "cancel_note": "Se cancelará con tu cuenta, sin pedirte la contraseña."
