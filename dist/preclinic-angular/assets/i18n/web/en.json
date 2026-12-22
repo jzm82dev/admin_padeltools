@@ -405,6 +405,12 @@
       "playoffs": "Playoffs",
       "register_in": "Register in {{category}}"
     },
+    "booking_session": {
+      "title": "Booking with your account",
+      "not_you": "Not you? Use another account",
+      "expired": "Your session has expired. Sign in again to book.",
+      "cancel_note": "It will be cancelled with your account, no password needed."
+    },
     "online_payment": {
       "title": "Pay for your booking",
       "amount": "Amount:",

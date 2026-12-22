@@ -746,6 +746,7 @@
         "error": "Error!",
         "success": "¡Bien!",
         "hello": "Hola",
+        "have_nice_day": "¡Que tengas un buen día!",
         "data_save_correctly": "Datos guardados correctamente.",
         "error_star_lower_end": "La hora de comienzo no puede ser mayor que la de final",
         "register_user_tournament": "Te has inscrito en el torneo correctamente. ¡SUERTE¡",
