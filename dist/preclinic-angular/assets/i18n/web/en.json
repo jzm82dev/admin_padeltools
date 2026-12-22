@@ -407,6 +407,7 @@
     },
     "booking_session": {
       "title": "Booking with your account",
+      "join_title": "Joining with your account",
       "not_you": "Not you? Use another account",
       "expired": "Your session has expired. Sign in again to book.",
       "cancel_note": "It will be cancelled with your account, no password needed."
