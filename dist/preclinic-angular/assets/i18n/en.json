@@ -1001,6 +1001,26 @@
         "club": "club",
         "player":"player"
     },
+      "google_login": {
+          "or": "or",
+          "or_email": "or with your email",
+          "players_only": "Only players can sign in with Google.",
+          "link_info": "There is already an account with that mobile number. Sign in with its email and password: your Google account will be linked and next time you can use the button.",
+          "signup_title": "Just your mobile number",
+          "signup_intro_1": "You signed in with Google as",
+          "signup_intro_2": "Check your name and add your mobile number: we only ask once, to find your bookings and matches at your club.",
+          "use_email": "I’d rather sign up with email and password",
+          "errors": {
+              "not_a_player": "Only players can sign in with Google. If you manage a club, sign in with your email and password.",
+              "social_unavailable": "We can’t sign you in with Google right now. Try again in a moment or use your email and password.",
+              "invalid_social_token": "We couldn’t check your Google account. Please try again.",
+              "social_email_missing": "Google didn’t give us your email. Sign up with email and password.",
+              "email_not_verified": "Confirm your email before signing in. We sent you a link when you signed up.",
+              "signup_expired": "Too much time has passed. Press the Google button again.",
+              "check_fields": "Check your name, surname and mobile number.",
+              "generic": "Something went wrong signing in with Google. Please try again."
+          }
+      },
       "remember_password": {
         "title": "Forgot your password?",
         "intro": "Enter your email address and we will send you a link to reset your password.",

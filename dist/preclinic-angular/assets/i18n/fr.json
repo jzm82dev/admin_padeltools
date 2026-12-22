@@ -1003,6 +1003,26 @@
         "club": "club",
         "player":"joueur"
     },
+      "google_login": {
+          "or": "ou",
+          "or_email": "ou avec votre e-mail",
+          "players_only": "Seuls les joueurs peuvent se connecter avec Google.",
+          "link_info": "Il existe déjà un compte avec ce numéro de mobile. Connectez-vous avec son e-mail et son mot de passe : votre compte Google sera associé et la prochaine fois vous pourrez utiliser le bouton.",
+          "signup_title": "Il ne manque que votre mobile",
+          "signup_intro_1": "Vous vous êtes connecté avec Google en tant que",
+          "signup_intro_2": "Vérifiez votre nom et indiquez votre mobile : nous ne le demandons qu’une fois, pour retrouver vos réservations et vos matchs dans votre club.",
+          "use_email": "Je préfère m’inscrire avec un e-mail et un mot de passe",
+          "errors": {
+              "not_a_player": "Seuls les joueurs peuvent se connecter avec Google. Si vous gérez un club, connectez-vous avec votre e-mail et votre mot de passe.",
+              "social_unavailable": "Impossible de vous connecter avec Google pour le moment. Réessayez dans un instant ou utilisez votre e-mail et votre mot de passe.",
+              "invalid_social_token": "Nous n’avons pas pu vérifier votre compte Google. Réessayez.",
+              "social_email_missing": "Google ne nous a pas donné votre e-mail. Inscrivez-vous avec un e-mail et un mot de passe.",
+              "email_not_verified": "Confirmez votre e-mail avant de vous connecter. Nous vous avons envoyé un lien lors de votre inscription.",
+              "signup_expired": "Trop de temps s’est écoulé. Appuyez de nouveau sur le bouton Google.",
+              "check_fields": "Vérifiez votre prénom, votre nom et votre mobile.",
+              "generic": "Une erreur s’est produite lors de la connexion avec Google. Réessayez."
+          }
+      },
       "remember_password": {
         "title": "Mot de passe oublié",
         "intro": "Entrez votre adresse e-mail et nous vous enverrons un lien pour réinitialiser votre mot de passe.",

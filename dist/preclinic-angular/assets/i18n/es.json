@@ -1006,6 +1006,26 @@
         "club": "club",
         "player":"Jugador"
     },
+    "google_login": {
+        "or": "o",
+        "or_email": "o con tu email",
+        "players_only": "Con Google solo entran los jugadores.",
+        "link_info": "Ya hay una cuenta con ese móvil. Entra con su email y contraseña: tu cuenta de Google quedará unida y la próxima vez podrás entrar con el botón.",
+        "signup_title": "Solo falta tu móvil",
+        "signup_intro_1": "Has entrado con Google como",
+        "signup_intro_2": "Revisa tu nombre y pon tu móvil: lo pedimos una sola vez para encontrar tus reservas y partidos en tu club.",
+        "use_email": "Prefiero registrarme con email y contraseña",
+        "errors": {
+            "not_a_player": "Con Google solo entran los jugadores. Si gestionas un club, entra con tu email y contraseña.",
+            "social_unavailable": "Ahora no podemos entrar con Google. Inténtalo en un momento o usa tu email y contraseña.",
+            "invalid_social_token": "No hemos podido comprobar tu cuenta de Google. Inténtalo otra vez.",
+            "social_email_missing": "Google no nos ha dado tu email. Regístrate con email y contraseña.",
+            "email_not_verified": "Confirma tu email antes de entrar. Te enviamos un enlace al registrarte.",
+            "signup_expired": "Ha pasado demasiado tiempo. Vuelve a pulsar el botón de Google.",
+            "check_fields": "Revisa tu nombre, apellidos y móvil.",
+            "generic": "Ha habido un error al entrar con Google. Inténtalo otra vez."
+        }
+    },
     "remember_password": {
         "title": "Recuperar contraseña",
         "intro": "Introduce tu email y te enviaremos un enlace para que puedas cambiar tu contraseña.",
