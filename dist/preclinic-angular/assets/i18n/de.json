@@ -1003,6 +1003,26 @@
         "club": "club",
         "player":"Spieler"
     },
+      "google_login": {
+          "or": "oder",
+          "or_email": "oder mit deiner E-Mail",
+          "players_only": "Mit Google können sich nur Spieler anmelden.",
+          "link_info": "Es gibt schon ein Konto mit dieser Handynummer. Melde dich mit dessen E-Mail und Passwort an: Dein Google-Konto wird verknüpft und beim nächsten Mal kannst du den Button nutzen.",
+          "signup_title": "Nur noch deine Handynummer",
+          "signup_intro_1": "Du hast dich mit Google angemeldet als",
+          "signup_intro_2": "Prüfe deinen Namen und gib deine Handynummer ein: Wir fragen nur einmal danach, um deine Buchungen und Spiele in deinem Club zu finden.",
+          "use_email": "Ich registriere mich lieber mit E-Mail und Passwort",
+          "errors": {
+              "not_a_player": "Mit Google können sich nur Spieler anmelden. Wenn du einen Club verwaltest, melde dich mit deiner E-Mail und deinem Passwort an.",
+              "social_unavailable": "Die Anmeldung mit Google klappt gerade nicht. Versuch es gleich noch einmal oder nutze E-Mail und Passwort.",
+              "invalid_social_token": "Wir konnten dein Google-Konto nicht prüfen. Versuch es noch einmal.",
+              "social_email_missing": "Google hat uns deine E-Mail nicht gegeben. Registriere dich mit E-Mail und Passwort.",
+              "email_not_verified": "Bestätige deine E-Mail, bevor du dich anmeldest. Wir haben dir bei der Registrierung einen Link geschickt.",
+              "signup_expired": "Es ist zu viel Zeit vergangen. Drück noch einmal auf den Google-Button.",
+              "check_fields": "Prüfe deinen Vornamen, Nachnamen und deine Handynummer.",
+              "generic": "Bei der Anmeldung mit Google ist ein Fehler aufgetreten. Versuch es noch einmal."
+          }
+      },
       "remember_password": {
         "title": "Passwort vergessen",
         "intro": "Gib deine E-Mail-Adresse ein und wir senden dir einen Link zum Zurücksetzen deines Passworts.",
