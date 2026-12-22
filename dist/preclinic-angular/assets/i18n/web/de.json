@@ -405,6 +405,12 @@
       "playoffs": "Playoffs",
       "register_in": "Anmeldung für {{category}}"
     },
+    "booking_session": {
+      "title": "Buchung mit deinem Konto",
+      "not_you": "Nicht du? Anderes Konto verwenden",
+      "expired": "Deine Sitzung ist abgelaufen. Melde dich erneut an, um zu buchen.",
+      "cancel_note": "Sie wird mit deinem Konto storniert, ohne Passwort."
+    },
     "online_payment": {
       "title": "Buchung bezahlen",
       "amount": "Betrag:",

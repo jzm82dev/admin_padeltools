@@ -743,6 +743,7 @@
         "error": "Fehler!",
         "success": "Super!",
         "hello": "Hallo",
+        "have_nice_day": "Einen schönen Tag!",
         "data_save_correctly": "Daten gespeichert.",
         "error_star_lower_end": "Die Startzeit darf nicht nach der Endzeit liegen",
         "register_user_tournament": "Du bist erfolgreich für das Turnier angemeldet. Viel Glück!",

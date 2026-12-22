@@ -743,6 +743,7 @@
         "error": "Erreur !",
         "success": "Parfait !",
         "hello": "Bonjour",
+        "have_nice_day": "Bonne journée !",
         "data_save_correctly": "Données enregistrées.",
         "error_star_lower_end": "L'heure de début ne peut pas être postérieure à l'heure de fin",
         "register_user_tournament": "Votre inscription au tournoi est confirmée. Bonne chance !",

@@ -743,6 +743,7 @@
         "error": "Error!",
         "success": "Good!",
         "hello": "Hello",
+        "have_nice_day": "Have a nice day!",
         "data_save_correctly": "Data saved correctly.",
         "register_user_tournament": "You have successfully entered the tournament, GOOD LUCK!",
         "book_save_correctly": "Book created correctly",

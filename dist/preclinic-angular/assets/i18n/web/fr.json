@@ -405,6 +405,12 @@
       "playoffs": "Phases finales",
       "register_in": "Inscription en {{category}}"
     },
+    "booking_session": {
+      "title": "Réservation avec votre compte",
+      "not_you": "Ce n’est pas vous ? Utiliser un autre compte",
+      "expired": "Votre session a expiré. Reconnectez-vous pour réserver.",
+      "cancel_note": "Elle sera annulée avec votre compte, sans mot de passe."
+    },
     "online_payment": {
       "title": "Payer la réservation",
       "amount": "Montant :",
