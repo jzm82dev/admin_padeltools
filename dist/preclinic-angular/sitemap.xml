@@ -406,7 +406,14 @@
   <!-- Guías para organizar torneos y cuadros por número de parejas (solo en español). -->
   <url>
     <loc>https://weloveracket.com/como-organizar-torneo-padel</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Guía del americano con sus tablas de rotación (solo en español). -->
+  <url>
+    <loc>https://weloveracket.com/americano-padel</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
