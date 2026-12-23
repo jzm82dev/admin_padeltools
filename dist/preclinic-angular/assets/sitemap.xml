@@ -424,6 +424,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- Guía para llenar las pistas de un club (solo en español). -->
+  <url>
+    <loc>https://weloveracket.com/como-llenar-pistas-padel</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <url>
     <loc>https://weloveracket.com/cuadro-torneo-padel-6-parejas</loc>
     <lastmod>2026-12-11</lastmod>
