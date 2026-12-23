@@ -431,6 +431,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- Guía para añadir el pickleball en pistas de pádel y tenis (solo en español). -->
+  <url>
+    <loc>https://weloveracket.com/pickleball-pista-padel-tenis</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <url>
     <loc>https://weloveracket.com/cuadro-torneo-padel-6-parejas</loc>
     <lastmod>2026-12-11</lastmod>
@@ -463,7 +470,7 @@
   </url>
   <url>
     <loc>https://weloveracket.com/como-organizar-torneo-pickleball</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -507,7 +514,7 @@
   <!-- Guía para jugadores: qué es el pickleball (solo en español). -->
   <url>
     <loc>https://weloveracket.com/que-es-el-pickleball</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
