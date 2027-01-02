@@ -136,7 +136,7 @@
       "heading_2": "FRÉQUENTES",
       "icon": "Icône de question",
       "club_q1": "Existe-t-il une application WeLoveRacket ?",
-      "club_a1": "Oui. Vos joueurs disposent gratuitement de l'application WeLoveRacket pour iPhone et Android, sur l'App Store et Google Play. Et votre équipe gère le club depuis le navigateur, sur n'importe quel ordinateur, tablette ou mobile, sans rien installer.",
+      "club_a1": "Oui. Vos joueurs disposent gratuitement de l'app WeLoveRacket pour iPhone et Android, sur l'App Store et Google Play. Et avec votre compte d'administrateur, vous gérez le club depuis cette même app : le planning du jour, les réservations et les résultats de vos championnats et tournois. Votre équipe peut aussi tout gérer depuis le navigateur de n'importe quel ordinateur, tablette ou mobile, sans rien installer.",
       "club_q2": "Qu'est-ce qui vous différencie ?",
       "club_a2": "Nous sommes proches de vous et nous nous adaptons à vos besoins. S'il vous manque une fonctionnalité, il suffit de nous la demander. Nous sommes comme le commerce de quartier face aux grandes surfaces.",
       "club_q3": "WeLoveRacket est-il gratuit ?",
@@ -193,6 +193,14 @@
       "item_2": "Inscrivez-vous aux championnats et aux tournois, seul ou avec votre partenaire.",
       "item_3": "Consultez vos matchs, vos résultats et les classements.",
       "item_4": "Recevez une alerte pour les nouveaux championnats et tournois, et un rappel avant votre réservation."
+    },
+    "club_app_section": {
+      "title": "Gérez votre club depuis votre mobile",
+      "intro": "Avec votre compte d'administrateur du club, dans la même app WeLoveRacket pour iPhone et Android. Depuis le terrain ou depuis chez vous :",
+      "item_1": "Consultez le planning du jour de tous vos terrains, avec les créneaux libres.",
+      "item_2": "Créez des réservations pour vos membres ou pour ceux qui appellent.",
+      "item_3": "Déplacez, annulez ou marquez une réservation comme payée : le joueur reçoit une notification sur son mobile.",
+      "item_4": "Saisissez les résultats de vos championnats et tournois dès la fin de chaque match."
     },
     "features": {
       "tag": "Fonctionnalités",

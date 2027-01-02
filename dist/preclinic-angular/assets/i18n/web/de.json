@@ -136,7 +136,7 @@
       "heading_2": "FRAGEN",
       "icon": "Fragensymbol",
       "club_q1": "Gibt es eine WeLoveRacket-App?",
-      "club_a1": "Ja. Deine Spieler bekommen die WeLoveRacket-App kostenlos für iPhone und Android, im App Store und bei Google Play. Und dein Team verwaltet den Club im Browser, auf jedem Computer, Tablet oder Handy, ohne etwas zu installieren.",
+      "club_a1": "Ja. Deine Spieler bekommen die WeLoveRacket-App kostenlos für iPhone und Android, im App Store und bei Google Play. Und mit deinem Administratorkonto verwaltest du den Club in derselben App: den Tagesplan, die Buchungen und die Ergebnisse deiner Ligen und Turniere. Dein Team kann außerdem alles im Browser auf jedem Computer, Tablet oder Handy verwalten, ohne etwas zu installieren.",
       "club_q2": "Was unterscheidet euch von anderen?",
       "club_a2": "Wir sind nah dran und passen uns deinen Bedürfnissen an. Wenn du eine Funktion möchtest, die es noch nicht gibt, sag uns einfach Bescheid. Wir sind wie der Laden um die Ecke im Vergleich zum großen Einkaufszentrum.",
       "club_q3": "Ist WeLoveRacket kostenlos?",
@@ -193,6 +193,14 @@
       "item_2": "Melde dich für Ligen und Turniere an, allein oder mit deinem Partner.",
       "item_3": "Sieh dir deine Spiele, Ergebnisse und Tabellen an.",
       "item_4": "Erhalte Hinweise zu neuen Ligen und Turnieren und eine Erinnerung vor deiner Buchung."
+    },
+    "club_app_section": {
+      "title": "Verwalte deinen Club vom Handy aus",
+      "intro": "Mit deinem Administratorkonto des Clubs, in derselben WeLoveRacket-App für iPhone und Android. Vom Platz aus oder von zu Hause:",
+      "item_1": "Sieh dir den Tagesplan all deiner Plätze an, mit den freien Zeiten.",
+      "item_2": "Lege Buchungen für deine Mitglieder an oder für alle, die anrufen.",
+      "item_3": "Verschiebe, storniere oder markiere eine Buchung als bezahlt: Der Spieler bekommt eine Benachrichtigung aufs Handy.",
+      "item_4": "Trage die Ergebnisse deiner Ligen und Turniere direkt nach jedem Spiel ein."
     },
     "features": {
       "tag": "Funktionen",
