@@ -1048,6 +1048,7 @@
         "locale_en": "Anglais",
         "locale_fr": "Français",
         "locale_de": "Allemand",
+        "locale_it": "Italien",
         "send": "Envoyer",
         "confirm": "Vous allez envoyer cet avis à tous les téléphones qui ont l'app en : {{locales}}. C'est irréversible. L'envoyer ?",
         "confirm_send": "Oui, envoyer",
