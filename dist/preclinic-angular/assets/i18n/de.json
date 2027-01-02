@@ -1048,6 +1048,7 @@
         "locale_en": "Englisch",
         "locale_fr": "Französisch",
         "locale_de": "Deutsch",
+        "locale_it": "Italienisch",
         "send": "Senden",
         "confirm": "Du sendest diese Mitteilung an alle Handys mit der App in: {{locales}}. Das lässt sich nicht rückgängig machen. Senden?",
         "confirm_send": "Ja, senden",

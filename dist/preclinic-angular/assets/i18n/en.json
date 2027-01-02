@@ -1046,6 +1046,7 @@
         "locale_en": "English",
         "locale_fr": "French",
         "locale_de": "German",
+        "locale_it": "Italian",
         "send": "Send",
         "confirm": "You are about to send this announcement to every phone with the app in: {{locales}}. It can't be undone. Send it?",
         "confirm_send": "Yes, send",

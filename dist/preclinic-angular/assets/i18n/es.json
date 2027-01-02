@@ -1051,6 +1051,7 @@
         "locale_en": "Inglés",
         "locale_fr": "Francés",
         "locale_de": "Alemán",
+        "locale_it": "Italiano",
         "send": "Enviar",
         "confirm": "Vas a enviar este aviso a todos los móviles con la app en: {{locales}}. No se puede deshacer. ¿Lo envías?",
         "confirm_send": "Sí, enviar",
