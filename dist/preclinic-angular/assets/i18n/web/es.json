@@ -136,7 +136,7 @@
       "heading_2": "FRECUENTES",
       "icon": "Icono de pregunta",
       "club_q1": "¿Hay app de WeLoveRacket?",
-      "club_a1": "Sí. Tus jugadores tienen gratis la app WeLoveRacket para iPhone y Android: la encuentran en el App Store y en Google Play. Y tu equipo gestiona el club desde el navegador, en cualquier ordenador, tablet o móvil, sin instalar nada.",
+      "club_a1": "Sí. Tus jugadores tienen gratis la app WeLoveRacket para iPhone y Android, en App Store y Google Play. Y tú, con tu cuenta de administrador, gestionas el club desde esa misma app: el cuadrante del día, las reservas y los resultados de tus ligas y torneos. Tu equipo también puede gestionarlo todo desde el navegador de cualquier ordenador, tablet o móvil, sin instalar nada.",
       "club_q2": "¿Qué os diferencia del resto?",
       "club_a2": "Somos cercanos y nos adaptamos a tus necesidades. Si quieres una funcionalidad que aún no tenemos, basta con que nos la pidas. Somos como la tienda de tu barrio frente a las grandes superficies.",
       "club_q3": "¿WeLoveRacket es gratis?",
@@ -193,6 +193,14 @@
       "item_2": "Apúntate a ligas y torneos, solo o con tu pareja.",
       "item_3": "Consulta tus partidos, resultados y clasificaciones.",
       "item_4": "Recibe avisos de ligas y torneos nuevos, y un recordatorio antes de tu reserva."
+    },
+    "club_app_section": {
+      "title": "Gestiona tu club desde el móvil",
+      "intro": "Con tu cuenta de administrador del club, en la misma app WeLoveRacket para iPhone y Android. Desde la pista o desde casa:",
+      "item_1": "Mira el cuadrante del día de todas tus pistas, con los huecos libres.",
+      "item_2": "Crea reservas para tus socios o para quien llame por teléfono.",
+      "item_3": "Mueve, cancela o marca como pagada una reserva: el jugador recibe el aviso en el móvil.",
+      "item_4": "Pon los resultados de tus ligas y torneos al acabar cada partido."
     },
     "features": {
       "tag": "Características",

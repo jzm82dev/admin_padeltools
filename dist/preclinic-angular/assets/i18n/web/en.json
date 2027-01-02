@@ -136,7 +136,7 @@
       "heading_2": "ASKED QUESTIONS",
       "icon": "Question icon",
       "club_q1": "Is there a WeLoveRacket app?",
-      "club_a1": "Yes. Your players get the WeLoveRacket app for free on iPhone and Android, from the App Store and Google Play. And your team runs the club from the browser on any computer, tablet or phone, with nothing to install.",
+      "club_a1": "Yes. Your players get the WeLoveRacket app for free on iPhone and Android, from the App Store and Google Play. And with your administrator account you run the club from that same app: the day's schedule, bookings and your league and tournament results. Your team can also run everything from the browser on any computer, tablet or phone, with nothing to install.",
       "club_q2": "What makes you different?",
       "club_a2": "We are approachable and we adapt to your needs. If you want a feature we do not have yet, just ask. We are like your local shop compared with a big supermarket.",
       "club_q3": "Is WeLoveRacket free?",
@@ -193,6 +193,14 @@
       "item_2": "Sign up for leagues and tournaments, on your own or with your partner.",
       "item_3": "Check your matches, results and standings.",
       "item_4": "Get notified about new leagues and tournaments, and a reminder before your booking."
+    },
+    "club_app_section": {
+      "title": "Run your club from your phone",
+      "intro": "With your club administrator account, in the same WeLoveRacket app for iPhone and Android. From the court or from home:",
+      "item_1": "See the day's schedule for all your courts, with the free slots.",
+      "item_2": "Create bookings for your members or for anyone who calls.",
+      "item_3": "Move, cancel or mark a booking as paid: the player gets a notification on their phone.",
+      "item_4": "Enter your league and tournament results as soon as each match ends."
     },
     "features": {
       "tag": "Features",
